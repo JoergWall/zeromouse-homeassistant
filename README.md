@@ -89,7 +89,8 @@ cat and the* Wrong / Right / Delete *buttons. The Halloween frames are added by 
 |---|---|
 | ZeroMOUSE 2.0 (firmware 0.17.x, EU cloud, app 1.14.x) | Tested |
 | Other ZeroMOUSE devices that use the ZeroMOUSE app | Expected to work, not tested |
-| ZeroMOUSE Cat Flap (the manufacturer's own flap) | Unknown, not tested |
+| ZeroMOUSE Cat Flap (the manufacturer's own flap) \
+(firmware 0.18.x, EU cloud, app 1.14.x) | Tested |
 
 Settings the device does not support are still shown, because the cloud API does not
 report device capabilities.
@@ -100,6 +101,8 @@ ZeroMOUSE sits in front of an existing **microchip** cat flap. When it sees prey
 a "foreign chip" signal to the flap's RFID reader, so the flap stays locked with its own
 logic. The integration does not talk to the flap. The flap only matters if you want to
 know which cat it was (see [Matching events with your cat flap](#matching-events-with-your-cat-flap)).
+The only exception to this list is the ZeroMOUSE cat flap, which integrates the
+recognition and flap into a single device.
 
 | Cat flap | Compatible with ZeroMOUSE ¹ | Passages in Home Assistant | Matching |
 |---|---|---|---|

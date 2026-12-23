@@ -93,7 +93,8 @@ ZeroMOUSE selbst hinzu.*
 |---|---|
 | ZeroMOUSE 2.0 (Firmware 0.17.x, EU-Cloud, App 1.14.x) | Getestet |
 | Andere ZeroMOUSE-Geräte, die die ZeroMOUSE-App nutzen | Sollte funktionieren, nicht getestet |
-| ZeroMOUSE Cat Flap (die eigene Klappe des Herstellers) | Unbekannt, nicht getestet |
+| ZeroMOUSE Cat Flap (die eigene Klappe des Herstellers) \
+(Firmware 0.18.x, EU-Cloud, App 1.14.x )| Gegetestet |
 
 Einstellungen, die das Gerät nicht beherrscht, werden trotzdem angezeigt, weil die
 Cloud-API die Fähigkeiten eines Geräts nicht meldet.
@@ -105,6 +106,8 @@ es dem RFID-Leser der Klappe ein „Fremdchip“-Signal, sodass die Klappe mit i
 Logik verriegelt bleibt. Die Integration spricht nicht mit der Klappe. Die Klappe spielt nur
 eine Rolle, wenn du wissen willst, welche Katze es war (siehe
 [Ereignisse mit der Katzenklappe verknüpfen](#ereignisse-mit-der-katzenklappe-verknüpfen)).
+Die einzige Ausnahme ist die ZeroMOUSE Katzenklappe, die Erkennung und Klappe in einem
+einizgen Gerät vereint.
 
 | Katzenklappe | Mit ZeroMOUSE kompatibel ¹ | Durchgänge in Home Assistant | Verknüpfung |
 |---|---|---|---|
